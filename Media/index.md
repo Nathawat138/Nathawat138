@@ -1,7 +1,5 @@
 # Nathawat THALANGGAN
 
-## Media
-
 ## 1. Keyword
 **Media**
 
